@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-04T19:17:15.697Z",
+  "asOf": "2026-12-07T23:55:20.257Z",
   "source": "Yahoo Finance chart API",
   "rows": [
     {
@@ -9,22 +9,12 @@
       "tradingView": "TWSE:2330",
       "currency": "TWD",
       "exchangeName": "TAI",
-      "regularMarketTime": "2026-12-04T05:30:03.000Z",
-      "latestClose": 2315,
-      "latestDate": "2026-12-03",
-      "change": 5,
-      "changePercent": 0.21645021645021645,
+      "regularMarketTime": "2026-12-07T05:30:02.000Z",
+      "latestClose": 2140,
+      "latestDate": "2026-12-07",
+      "change": -120,
+      "changePercent": -5.3097345132743365,
       "points": [
-        {
-          "date": "2026-06-04",
-          "close": 2385,
-          "volume": 25054494
-        },
-        {
-          "date": "2026-06-05",
-          "close": 2365,
-          "volume": 32795780
-        },
         {
           "date": "2026-06-08",
           "close": 2295,
@@ -639,6 +629,16 @@
           "date": "2026-12-03",
           "close": 2315,
           "volume": 23715527
+        },
+        {
+          "date": "2026-12-04",
+          "close": 2260,
+          "volume": 26863958
+        },
+        {
+          "date": "2026-12-07",
+          "close": 2140,
+          "volume": 31219153
         }
       ]
     },
@@ -649,22 +649,12 @@
       "tradingView": "TWSE:2317",
       "currency": "TWD",
       "exchangeName": "TAI",
-      "regularMarketTime": "2026-12-04T05:30:08.000Z",
-      "latestClose": 228,
-      "latestDate": "2026-12-03",
-      "change": 4,
-      "changePercent": 1.7857142857142856,
+      "regularMarketTime": "2026-12-07T05:30:08.000Z",
+      "latestClose": 214,
+      "latestDate": "2026-12-07",
+      "change": -9,
+      "changePercent": -4.0358744394618835,
       "points": [
-        {
-          "date": "2026-06-04",
-          "close": 293,
-          "volume": 105281727
-        },
-        {
-          "date": "2026-06-05",
-          "close": 284.5,
-          "volume": 89253266
-        },
         {
           "date": "2026-06-08",
           "close": 269.5,
@@ -1279,6 +1269,16 @@
           "date": "2026-12-03",
           "close": 228,
           "volume": 25304553
+        },
+        {
+          "date": "2026-12-04",
+          "close": 223,
+          "volume": 22632955
+        },
+        {
+          "date": "2026-12-07",
+          "close": 214,
+          "volume": 31038410
         }
       ]
     },
@@ -1289,22 +1289,12 @@
       "tradingView": "TWSE:2454",
       "currency": "TWD",
       "exchangeName": "TAI",
-      "regularMarketTime": "2026-12-04T05:30:03.000Z",
-      "latestClose": 3995,
-      "latestDate": "2026-12-03",
-      "change": 70,
-      "changePercent": 1.78343949044586,
+      "regularMarketTime": "2026-12-07T05:30:02.000Z",
+      "latestClose": 3725,
+      "latestDate": "2026-12-07",
+      "change": -125,
+      "changePercent": -3.2467532467532463,
       "points": [
-        {
-          "date": "2026-06-04",
-          "close": 4430,
-          "volume": 8958387
-        },
-        {
-          "date": "2026-06-05",
-          "close": 4300,
-          "volume": 10685775
-        },
         {
           "date": "2026-06-08",
           "close": 4070,
@@ -1919,6 +1909,16 @@
           "date": "2026-12-03",
           "close": 3995,
           "volume": 8461608
+        },
+        {
+          "date": "2026-12-04",
+          "close": 3850,
+          "volume": 10713820
+        },
+        {
+          "date": "2026-12-07",
+          "close": 3725,
+          "volume": 9013879
         }
       ]
     },
@@ -1929,22 +1929,12 @@
       "tradingView": "TWSE:2308",
       "currency": "TWD",
       "exchangeName": "TAI",
-      "regularMarketTime": "2026-12-04T05:30:08.000Z",
-      "latestClose": 1235,
-      "latestDate": "2026-12-03",
-      "change": 110,
-      "changePercent": 9.777777777777779,
+      "regularMarketTime": "2026-12-07T05:30:04.000Z",
+      "latestClose": 1080,
+      "latestDate": "2026-12-07",
+      "change": -120,
+      "changePercent": -10,
       "points": [
-        {
-          "date": "2026-06-04",
-          "close": 2425,
-          "volume": 7468543
-        },
-        {
-          "date": "2026-06-05",
-          "close": 2300,
-          "volume": 10553680
-        },
         {
           "date": "2026-06-08",
           "close": 2255,
@@ -2559,6 +2549,16 @@
           "date": "2026-12-03",
           "close": 1235,
           "volume": 19851915
+        },
+        {
+          "date": "2026-12-04",
+          "close": 1200,
+          "volume": 24917139
+        },
+        {
+          "date": "2026-12-07",
+          "close": 1080,
+          "volume": 15488201
         }
       ]
     },
@@ -2569,22 +2569,12 @@
       "tradingView": "TWSE:2382",
       "currency": "TWD",
       "exchangeName": "TAI",
-      "regularMarketTime": "2026-12-04T05:30:23.000Z",
-      "latestClose": 278,
-      "latestDate": "2026-12-03",
-      "change": 4.5,
-      "changePercent": 1.6453382084095063,
+      "regularMarketTime": "2026-12-07T05:30:24.000Z",
+      "latestClose": 262,
+      "latestDate": "2026-12-07",
+      "change": -8,
+      "changePercent": -2.9629629629629632,
       "points": [
-        {
-          "date": "2026-06-04",
-          "close": 404,
-          "volume": 72350922
-        },
-        {
-          "date": "2026-06-05",
-          "close": 390.5,
-          "volume": 67497439
-        },
         {
           "date": "2026-06-08",
           "close": 376.5,
@@ -3199,6 +3189,16 @@
           "date": "2026-12-03",
           "close": 278,
           "volume": 6525181
+        },
+        {
+          "date": "2026-12-04",
+          "close": 270,
+          "volume": 7153347
+        },
+        {
+          "date": "2026-12-07",
+          "close": 262,
+          "volume": 9743489
         }
       ]
     },
@@ -3209,22 +3209,12 @@
       "tradingView": "TWSE:3231",
       "currency": "TWD",
       "exchangeName": "TAI",
-      "regularMarketTime": "2026-12-04T05:30:09.000Z",
-      "latestClose": 167,
-      "latestDate": "2026-12-03",
-      "change": 2,
-      "changePercent": 1.2121212121212122,
+      "regularMarketTime": "2026-12-07T05:30:13.000Z",
+      "latestClose": 157,
+      "latestDate": "2026-12-07",
+      "change": -7,
+      "changePercent": -4.2682926829268295,
       "points": [
-        {
-          "date": "2026-06-04",
-          "close": 176,
-          "volume": 124943605
-        },
-        {
-          "date": "2026-06-05",
-          "close": 171,
-          "volume": 74300947
-        },
         {
           "date": "2026-06-08",
           "close": 163.5,
@@ -3839,6 +3829,16 @@
           "date": "2026-12-03",
           "close": 167,
           "volume": 20201258
+        },
+        {
+          "date": "2026-12-04",
+          "close": 164,
+          "volume": 16058340
+        },
+        {
+          "date": "2026-12-07",
+          "close": 157,
+          "volume": 23805813
         }
       ]
     },
@@ -3849,22 +3849,12 @@
       "tradingView": "TWSE:TAIEX",
       "currency": "TWD",
       "exchangeName": "TAI",
-      "regularMarketTime": "2026-12-04T05:33:15.000Z",
-      "latestClose": 42043.08984375,
-      "latestDate": "2026-12-03",
-      "change": 791.078125,
-      "changePercent": 1.9176716287037137,
+      "regularMarketTime": "2026-12-07T05:33:15.000Z",
+      "latestClose": 40963.4609375,
+      "latestDate": "2026-12-04",
+      "change": -1079.62890625,
+      "changePercent": -2.567910470572834,
       "points": [
-        {
-          "date": "2026-06-04",
-          "close": 45677.4609375,
-          "volume": 10148400
-        },
-        {
-          "date": "2026-06-05",
-          "close": 45070.94140625,
-          "volume": 8445300
-        },
         {
           "date": "2026-06-08",
           "close": 43502.78125,
@@ -4474,6 +4464,11 @@
           "date": "2026-12-03",
           "close": 42043.08984375,
           "volume": 3821700
+        },
+        {
+          "date": "2026-12-04",
+          "close": 40963.4609375,
+          "volume": 3674700
         }
       ]
     },
@@ -4484,22 +4479,12 @@
       "tradingView": "NASDAQ:IXIC",
       "currency": "USD",
       "exchangeName": "NIM",
-      "regularMarketTime": "2026-12-04T19:17:14.000Z",
-      "latestClose": 24220.38671875,
-      "latestDate": "2026-12-04",
-      "change": -552.6328125,
-      "changePercent": -2.2307850353198955,
+      "regularMarketTime": "2026-12-07T22:15:59.000Z",
+      "latestClose": 23826.03515625,
+      "latestDate": "2026-12-07",
+      "change": -360.744140625,
+      "changePercent": -1.491493084701894,
       "points": [
-        {
-          "date": "2026-06-04",
-          "close": 26830.9609375,
-          "volume": 8999970000
-        },
-        {
-          "date": "2026-06-05",
-          "close": 25709.4296875,
-          "volume": 11550140000
-        },
         {
           "date": "2026-06-08",
           "close": 25929.66015625,
@@ -5127,8 +5112,13 @@
         },
         {
           "date": "2026-12-04",
-          "close": 24220.38671875,
-          "volume": 5165248000
+          "close": 24186.779296875,
+          "volume": 8907170000
+        },
+        {
+          "date": "2026-12-07",
+          "close": 23826.03515625,
+          "volume": 8221011000
         }
       ]
     },
@@ -5139,22 +5129,12 @@
       "tradingView": "NASDAQ:SOX",
       "currency": "USD",
       "exchangeName": "NIM",
-      "regularMarketTime": "2026-12-04T19:17:15.000Z",
-      "latestClose": 9484.712890625,
-      "latestDate": "2026-12-04",
-      "change": -517.5771484375,
-      "changePercent": -5.174586483856968,
+      "regularMarketTime": "2026-12-07T22:15:59.000Z",
+      "latestClose": 8991.845703125,
+      "latestDate": "2026-12-07",
+      "change": -370.634765625,
+      "changePercent": -3.9587240460698556,
       "points": [
-        {
-          "date": "2026-06-04",
-          "close": 13617.5,
-          "volume": 0
-        },
-        {
-          "date": "2026-06-05",
-          "close": 12220.759765625,
-          "volume": 0
-        },
         {
           "date": "2026-06-08",
           "close": 12906.6904296875,
@@ -5782,7 +5762,12 @@
         },
         {
           "date": "2026-12-04",
-          "close": 9484.712890625,
+          "close": 9362.48046875,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 8991.845703125,
           "volume": 0
         }
       ]
@@ -5794,22 +5779,12 @@
       "tradingView": "TVC:DXY",
       "currency": "USD",
       "exchangeName": "NYB",
-      "regularMarketTime": "2026-12-04T19:07:03.000Z",
-      "latestClose": 104.89900207519531,
-      "latestDate": "2026-12-04",
-      "change": -0.14099884033203125,
-      "changePercent": -0.13423347210880343,
+      "regularMarketTime": "2026-12-07T23:04:58.000Z",
+      "latestClose": 104.67500305175781,
+      "latestDate": "2026-12-07",
+      "change": -0.22499847412109375,
+      "changePercent": -0.2144885327438117,
       "points": [
-        {
-          "date": "2026-06-04",
-          "close": 99.41000366210938,
-          "volume": 0
-        },
-        {
-          "date": "2026-06-05",
-          "close": 100.06999969482422,
-          "volume": 0
-        },
         {
           "date": "2026-06-08",
           "close": 100.05000305175781,
@@ -6437,7 +6412,12 @@
         },
         {
           "date": "2026-12-04",
-          "close": 104.89900207519531,
+          "close": 104.9000015258789,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 104.67500305175781,
           "volume": 0
         }
       ]
@@ -6449,22 +6429,12 @@
       "tradingView": "TVC:US10Y",
       "currency": "USD",
       "exchangeName": "CGI",
-      "regularMarketTime": "2026-12-04T19:02:04.000Z",
-      "latestClose": 5.01200008392334,
-      "latestDate": "2026-12-04",
-      "change": -0.06400012969970703,
-      "changePercent": -1.2608378054820113,
+      "regularMarketTime": "2026-12-07T19:59:52.000Z",
+      "latestClose": 5.004000186920166,
+      "latestDate": "2026-12-07",
+      "change": -0.017999649047851562,
+      "changePercent": -0.35841596248045343,
       "points": [
-        {
-          "date": "2026-06-04",
-          "close": 4.4770002365112305,
-          "volume": 0
-        },
-        {
-          "date": "2026-06-05",
-          "close": 4.535999774932861,
-          "volume": 0
-        },
         {
           "date": "2026-06-08",
           "close": 4.552000045776367,
@@ -7092,7 +7062,12 @@
         },
         {
           "date": "2026-12-04",
-          "close": 5.01200008392334,
+          "close": 5.021999835968018,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 5.004000186920166,
           "volume": 0
         }
       ]
